@@ -1,0 +1,4 @@
+2026-12-19 07:52:52,117 INFO backfilled 2 of 2 missed draw(s)
+2026-12-19 07:52:52,596 INFO logged 3 new draw(s): 3330081, 3330082, 3330083
+2026-12-19 07:52:54,137 INFO PATTERN retrained on 2000 draws: freq z (30)=-0.007, gap (log)=+0.018, lag-1=+0.026, lag-2=+0.001, lag-3=+0.005, pair affinity=+0.050, row momentum=+0.001, col momentum=+0.008, 10-draw burst=-0.006, gap dueness=-0.008
+2026-12-19 07:53:20,373 INFO batch done: latest 3330083 (was 3330080), 67231 draws total
