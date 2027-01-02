@@ -1,0 +1,3 @@
+2027-01-02 06:12:58,139 INFO backfilled 1 of 1 missed draw(s)
+2027-01-02 06:12:58,842 INFO logged 2 new draw(s): 3334257, 3334258
+2027-01-02 06:13:25,479 INFO batch done: latest 3334258 (was 3334256), 71399 draws total
